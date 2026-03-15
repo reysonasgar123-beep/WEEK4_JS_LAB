@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8; /* Increased line height for better readability */
+    background-color: #add8e6; /* Light Blue */
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 20px; /* Increased vertical padding */
+    text-align: center;
+    margin-bottom: 30px; /* Added spacing below header */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px; /* Spacing between title and nav */
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px; /* Increased horizontal spacing between links */
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px; /* Centers the content for better spacing */
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px; /* Increased spacing between sections */
+    padding: 25px; /* Increased internal spacing */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Softer corners */
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-bottom: 15px; /* Spacing below section titles */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Added consistent gap between form elements */
+}
+
+input, textarea, button {
+    padding: 12px; /* Increased clickable area */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #ffa500; /* Orange */
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #cc8400;
+}
+
+footer {
+    text-align: center;
+    padding: 30px; /* More padding for the footer */
+    background-color: #333;
+    color: #fff;
+    margin-top: 50px;
+}
+
+/* Modal Spacing */
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 40px; /* Roomier modal */
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.dark-mode {
+    background-color: #1a1a1a; /* Darker grey for better contrast */
+    color: white;
+}
+
+@media (max-width: 768px) {
+    header, footer {
+        text-align: center;
+        padding: 20px;
+    }
+    nav ul li {
+        display: block;
+        margin: 15px 0; /* Vertical spacing for mobile menu */
+    }
+}
